@@ -1,3 +1,4 @@
 # Exercise work: learner answers/attempts stay local, not committed
 **/exercises/*
 !**/exercises/.gitkeep
+./.venv/
