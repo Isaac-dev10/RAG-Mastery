@@ -2,3 +2,4 @@
 **/exercises/*
 !**/exercises/.gitkeep
 ./.venv/
+./.venv/lib/
