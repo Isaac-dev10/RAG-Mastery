@@ -30,8 +30,8 @@ def retrieve_documents(
     top_k: int = 3
 ) -> list[dict]:
     query_embedding = generator.generate([query])
-    # similarities = np.dot(document_embeddings, query_embedding.T).flatten()
-    similarities = np.array([cosine_similarity(doc_emb, query_embedding[0]) for doc_emb in document_embeddings])
+    similarities = np.dot(document_embeddings, query_embedding.T).flatten()
+    # similarities = np.array([cosine_similarity(doc_emb, query_embedding[0]) for doc_emb in document_embeddings])
     similarities_indices = np.argsort(similarities)[::-1][:top_k]
     return [
     {

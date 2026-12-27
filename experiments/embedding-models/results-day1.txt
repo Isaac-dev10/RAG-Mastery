@@ -1,0 +1,43 @@
+Documents: 10 from C:\Users\dev10\Desktop\RAG-Mastery\week-01\project\data\documents.json
+
+============================================================
+Model: sentence-transformers/all-MiniLM-L6-v2
+Embedding shape: (10, 384)
+Doc embedding time: 1.26s for 10 documents
+Norm min/max: 1.000000 / 1.000000
+
+Query: What is RAG?
+  1. 0.2649  retrieval-augmented generation
+  2. 0.1905  OAuth 2.0
+  3. 0.1859  FastAPI
+
+Query: How does retrieval augmented generation work?
+  1. 0.5561  retrieval-augmented generation
+  2. 0.2668  Database Indexes
+  3. 0.1838  Machine Learning
+
+Query: What is the relationship between LLMs and external documents?
+  1. 0.2731  retrieval-augmented generation
+  2. 0.2189  SQL Server
+  3. 0.1905  Machine Learning
+
+============================================================
+Model: sentence-transformers/all-mpnet-base-v2
+Embedding shape: (10, 768)
+Doc embedding time: 0.21s for 10 documents
+Norm min/max: 1.000000 / 1.000000
+
+Query: What is RAG?
+  1. 0.2331  retrieval-augmented generation
+  2. 0.1815  SQL Server
+  3. 0.1163  Python Programming
+
+Query: How does retrieval augmented generation work?
+  1. 0.5730  retrieval-augmented generation
+  2. 0.1772  Database Indexes
+  3. 0.1653  Machine Learning
+
+Query: What is the relationship between LLMs and external documents?
+  1. 0.2642  retrieval-augmented generation
+  2. 0.1644  Database Indexes
+  3. 0.1230  SQL Server

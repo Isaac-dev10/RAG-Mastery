@@ -1,0 +1,102 @@
+(.venv) PS C:\Users\dev10\Desktop\RAG-Mastery\week-01\project> python -m retrieval.search
+Loading weights: 100%|███████████████████████████████████████████████████████████████████| 103/103 [00:00<00:00, 301.13it/s] 
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Selected query: What is RAG? 
+__________________________________________________ 
+Query: What is RAG? 
+Top 3 results:
+Score: 0.2649
+Title: retrieval-augmented generation
+Content: retrieval-augmented generation( RAG ) is an AI architecture that lets large language models (LLMs) pull relevant facts from external sources
+--------------------------------------------------
+Score: 0.1905
+Title: OAuth 2.0
+Content: OAuth 2.0 is an authorization framework that allows applications to access protected resources.
+--------------------------------------------------
+Score: 0.1859
+Title: FastAPI
+Content: FastAPI is a Python framework for building high-performance REST APIs.
+--------------------------------------------------
+Selected query: How does retrieval augmented generation work?
+__________________________________________________ 
+Query: How does retrieval augmented generation work? 
+Top 3 results:
+Score: 0.5561
+Title: retrieval-augmented generation
+Content: retrieval-augmented generation( RAG ) is an AI architecture that lets large language models (LLMs) pull relevant facts from external sources
+--------------------------------------------------
+Score: 0.2668
+Title: Database Indexes
+Content: Database indexes improve query performance by helping the database locate records efficiently.
+--------------------------------------------------
+Score: 0.1838
+Title: Machine Learning
+Content: Machine learning is a subset of artificial intelligence that enables systems to learn from data.
+--------------------------------------------------
+Selected query: What is the relationship between LLMs and external documents?
+__________________________________________________ 
+Query: What is the relationship between LLMs and external documents? 
+Top 3 results:
+Score: 0.2731
+Title: retrieval-augmented generation
+Content: retrieval-augmented generation( RAG ) is an AI architecture that lets large language models (LLMs) pull relevant facts from external sources
+--------------------------------------------------
+Score: 0.2189
+Title: SQL Server
+Content: SQL Server is a relational database management system developed by Microsoft.
+--------------------------------------------------
+Score: 0.1905
+Title: Machine Learning
+Content: Machine learning is a subset of artificial intelligence that enables systems to learn from data.
+
+_____________________________________________________________________________________________________________________________________________
+
+
+Selected query: What is RAG? 
+__________________________________________________ 
+Query: What is RAG? 
+Top 3 results:
+Score: 0.2649
+Title: retrieval-augmented generation
+Content: retrieval-augmented generation( RAG ) is an AI architecture that lets large language models (LLMs) pull relevant facts from external sources
+--------------------------------------------------
+Score: 0.1905
+Title: OAuth 2.0
+Content: OAuth 2.0 is an authorization framework that allows applications to access protected resources.
+--------------------------------------------------
+Score: 0.1859
+Title: FastAPI
+Content: FastAPI is a Python framework for building high-performance REST APIs.
+--------------------------------------------------
+Selected query: How does retrieval augmented generation work?
+__________________________________________________ 
+Query: How does retrieval augmented generation work? 
+Top 3 results:
+Score: 0.5561
+Title: retrieval-augmented generation
+Content: retrieval-augmented generation( RAG ) is an AI architecture that lets large language models (LLMs) pull relevant facts from external sources
+--------------------------------------------------
+Score: 0.2668
+Title: Database Indexes
+Content: Database indexes improve query performance by helping the database locate records efficiently.
+--------------------------------------------------
+Score: 0.1838
+Title: Machine Learning
+Content: Machine learning is a subset of artificial intelligence that enables systems to learn from data.
+--------------------------------------------------
+Selected query: What is the relationship between LLMs and external documents?
+__________________________________________________ 
+Query: What is the relationship between LLMs and external documents? 
+Top 3 results:
+Score: 0.2731
+Title: retrieval-augmented generation
+Content: retrieval-augmented generation( RAG ) is an AI architecture that lets large language models (LLMs) pull relevant facts from external sources
+--------------------------------------------------
+Score: 0.2189
+Title: SQL Server
+Content: SQL Server is a relational database management system developed by Microsoft.
+--------------------------------------------------
+Score: 0.1905
+Title: Machine Learning
+Content: Machine learning is a subset of artificial intelligence that enables systems to learn from data.
+--------------------------------------------------

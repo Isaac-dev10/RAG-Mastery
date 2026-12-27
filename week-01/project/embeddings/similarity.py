@@ -30,10 +30,11 @@ def cosine_similarity(
     norm_a = np.linalg.norm(vector_a)
     norm_b = np.linalg.norm(vector_b)
 
-    if norm_a == 0 or norm_b == 0:
-        return 0.0
-
-    return dot_product / (norm_a * norm_b)
+    return (
+        0.0
+        if norm_a == 0 or norm_b == 0
+        else dot_product / (norm_a * norm_b)
+    )
 
 def euclidean_distance(vector_a: np.ndarray, vector_b: np.ndarray) -> float:
     """

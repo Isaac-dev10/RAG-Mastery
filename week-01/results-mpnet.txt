@@ -1,0 +1,47 @@
+Selected query: What is RAG? 
+__________________________________________________ 
+Query: What is RAG? 
+Top 3 results:
+Score: 0.2331
+Title: retrieval-augmented generation
+Content: retrieval-augmented generation( RAG ) is an AI architecture that lets large language models (LLMs) pull relevant facts from external sources
+--------------------------------------------------
+Score: 0.1815
+Title: SQL Server
+Content: SQL Server is a relational database management system developed by Microsoft.
+--------------------------------------------------
+Score: 0.1163
+Title: Python Programming
+Content: Python is a programming language used for backend development, automation, and artificial intelligence.
+--------------------------------------------------
+Selected query: How does retrieval augmented generation work?
+__________________________________________________ 
+Query: How does retrieval augmented generation work? 
+Top 3 results:
+Score: 0.5730
+Title: retrieval-augmented generation
+Content: retrieval-augmented generation( RAG ) is an AI architecture that lets large language models (LLMs) pull relevant facts from external sources
+--------------------------------------------------
+Score: 0.1772
+Title: Database Indexes
+Content: Database indexes improve query performance by helping the database locate records efficiently.
+--------------------------------------------------
+Score: 0.1653
+Title: Machine Learning
+Content: Machine learning is a subset of artificial intelligence that enables systems to learn from data.
+--------------------------------------------------
+Selected query: What is the relationship between LLMs and external documents?
+__________________________________________________ 
+Query: What is the relationship between LLMs and external documents? 
+Top 3 results:
+Score: 0.2642
+Title: retrieval-augmented generation
+Content: retrieval-augmented generation( RAG ) is an AI architecture that lets large language models (LLMs) pull relevant facts from external sources
+--------------------------------------------------
+Score: 0.1644
+Title: Database Indexes
+Content: Database indexes improve query performance by helping the database locate records efficiently.
+--------------------------------------------------
+Score: 0.1230
+Title: SQL Server
+Content: SQL Server is a relational database management system developed by Microsoft.
