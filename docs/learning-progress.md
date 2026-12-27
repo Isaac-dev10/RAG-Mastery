@@ -37,7 +37,8 @@ Tracked separately from project progress: building something does not prove unde
 - Project 2 — Custom RAG Engine (Weeks 3–4): Not started.
 - Project 3 — Advanced RAG Platform (Weeks 5–10): Not started.
 - Project 4 — Production RAG Service (Weeks 11–13): Not started.
-- Project 5 — Enterprise Knowledge Platform (Weeks 14–20): Not started.
+- Project 5 — Real-Time Log Intelligence Platform (Weeks 14–15): Not started.
+- Project 6 — Enterprise Knowledge Platform (Weeks 16–22): Not started.
 
 ## Next action
 

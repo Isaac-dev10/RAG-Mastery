@@ -62,11 +62,25 @@ Running glossary, keyed to the week where each concept is learned in
 - **Document-level permissions** — retrieval must only return chunks the requesting user/tenant is allowed to see.
 - **Prompt injection** — malicious instructions in documents or queries trying to override the system prompt or leak data; a security boundary, not a prompt wording problem.
 
-## Weeks 14–20 — Enterprise
+## Weeks 16-22 - Enterprise
 
 - **Tool calling / agent** — the model plans steps and calls external tools (including retrieval) instead of answering in one pass.
 - **Knowledge graph / Graph RAG** — entities and relations extracted from documents, retrieved as a graph/subgraph for multi-hop questions.
 - **Multi-hop / adaptive / corrective RAG** — strategies that retrieve iteratively, choose the strategy per question, or detect and repair bad retrieval.
 - **Multimodal RAG** — retrieval/generation over text plus images or other modalities.
 - **Multi-tenancy / tenant isolation** — separating each organization's data, indexes, and access so tenants can never see each other's documents.
-- **Observability** — structured logs, traces, and metrics (e.g. OpenTelemetry) showing latency, cost, and failures per request.
+- **Observability** - structured logs, traces, and metrics (e.g. OpenTelemetry) showing latency, cost, and failures per request.
+
+## Weeks 14-15 - Real-Time Data & Log Intelligence
+
+- **Event / streaming** - immutable timestamped records processed continuously, not in batches; consumers pull from a broker at their own pace (backpressure via queue depth).
+- **Producer / consumer / broker** - publisher, independent processor, and the queue/log (RabbitMQ first, Kafka later) decoupling them.
+- **At-least-once delivery** - ack after processing, so crashes cause redelivery (duplicates), never loss; consumers must be idempotent.
+- **Idempotency / deduplication** - unique event IDs + processed-ID store/upsert make re-delivery a no-op.
+- **Dead-letter queue (DLQ)** - poison/failed messages parked after max retries for inspection/replay instead of blocking the queue.
+- **Log normalization / enrichment** - parse JSON/text/stack traces into one schema, then add service, environment, correlation ID, severity.
+- **Correlation ID** - one ID tying gateway/service/DB logs of a single request or incident together.
+- **PII redaction** - strip secrets/PII from logs before storage/embedding; logs are a classic secret-leak surface.
+- **Selective embedding** - not every log line becomes a vector: structured fields stay filterable in PostgreSQL; embeddings cover meaningful errors/incident summaries.
+- **Freshness-aware / time-aware retrieval** - metadata time filters plus recency signals over recent and historical logs.
+- **Ingestion latency** - event time → queryable time; the pipeline's own key metric alongside queue depth and DLQ rate.

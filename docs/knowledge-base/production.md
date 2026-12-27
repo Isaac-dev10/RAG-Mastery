@@ -53,7 +53,7 @@ progress/status reporting, and backpressure when workers fall behind.
 
 Structured logs + traces (OpenTelemetry), caching (Redis) for repeated
 queries/embeddings, health/readiness endpoints, and cost/latency budgets
-per request. Week 19 measures; Week 11–13 builds the hooks.
+per request. Week 21 measures; Week 11–13 builds the hooks.
 
 ## 2. Required programming knowledge
 

@@ -1,22 +1,35 @@
-# Week 14 — Agentic RAG prototype
+# Week 14 - Real-time data processing (Module 6)
 
-Source: `docs/RAG_Engineering_Learning_Plan.md` §3 (20-week curriculum).
-Time: 20 hours — theory 4, docs/research 2, exercises 5, project 6, testing/evaluation 2, notes/review 1 (plan §2).
+Source: `docs/roadmap.md` Module 6 (TD-007). The canonical plan does not cover this module.
+Time: 20 hours — theory 4, docs/research 2, exercises 5, project 6, testing/evaluation 2, notes/review 1.
 
 ## Topics
 
-- Tool calling
-- Agents
-- Planning
-- LangGraph
+- Streaming architecture
+- RabbitMQ producer/consumer (Python)
+- Incremental ingestion and embeddings
+- Duplicates, retries, ordering, failures
+- Real-time retrieval API
+
+Kafka fundamentals are introduced conceptually; RabbitMQ is the implementation target.
+
+## Day plan
+
+| Day | Focus |
+|---|---|
+| 1 | Real-time ingestion architecture |
+| 2 | RabbitMQ producer/consumer in Python |
+| 3 | Incremental ingestion and embeddings |
+| 4 | Duplicates, retries, ordering, failures |
+| 5 | Real-time retrieval API |
 
 ## Practical outcome
 
-Agentic RAG prototype.
+Working real-time ingestion pipeline connected to the RAG engine.
 
 ## Project
 
-[`projects/enterprise-rag/`](../projects/enterprise-rag/README.md) — Project 5 - Enterprise Knowledge Platform (Weeks 14-20).
+[`projects/real-time-log-intelligence/`](../projects/real-time-log-intelligence/README.md) — Project 5 - Real-Time Log Intelligence Platform (Weeks 14-15).
 
 ## Acceptance
 

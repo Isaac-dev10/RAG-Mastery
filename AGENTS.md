@@ -114,8 +114,10 @@ enterprise-grade RAG systems independently.
 ## Canonical plan
 
 - `docs/RAG_Engineering_Learning_Plan.md` is the source of truth
-  (20 weeks, 5 projects, Week 1 detailed day by day).
-- `docs/roadmap.md` summarises it; `week-01/` … `week-20/` and
+  (20 weeks, 5 projects, Week 1 detailed day by day), extended by
+  Module 6 in `docs/roadmap.md` (Weeks 14–15 real-time data & log
+  intelligence, TD-007) = 22 weeks, 6 projects.
+- `docs/roadmap.md` summarises it; `week-01/` … `week-22/` and
   `projects/` READMEs are specialised from it.
 - `docs/learning-progress.md` records only evidence of completed work.
 - Start at Week 1, Day 1; do not move on merely because material was read.

@@ -1,22 +1,22 @@
-# Week 20 — Enterprise RAG capstone
+# Week 20 - Distributed ingestion design
 
 Source: `docs/RAG_Engineering_Learning_Plan.md` §3 (20-week curriculum).
 Time: 20 hours — theory 4, docs/research 2, exercises 5, project 6, testing/evaluation 2, notes/review 1 (plan §2).
 
 ## Topics
 
-- Integration
-- Deployment
-- Testing
-- Documentation
+- Distributed architecture
+- Scaling
+- Storage
+- Ingestion throughput
 
 ## Practical outcome
 
-Enterprise RAG capstone.
+Distributed ingestion design.
 
 ## Project
 
-[`projects/enterprise-rag/`](../projects/enterprise-rag/README.md) — Project 5 - Enterprise Knowledge Platform (Weeks 14-20).
+[`projects/enterprise-rag/`](../projects/enterprise-rag/README.md) — Project 6 - Enterprise Knowledge Platform (Weeks 16-22).
 
 ## Acceptance
 

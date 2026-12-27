@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "title": "Python Programming",
+        "content": "Python is a programming language used for backend development, automation, and artificial intelligence.",
+        "category": "programming",
+        "source": "python-basics"
+    },
+    {
+        "id": 2,
+        "title": "SQL Server",
+        "content": "SQL Server is a relational database management system developed by Microsoft.",
+        "category": "database",
+        "source": "database-guide"
+    },
+    {
+        "id": 3,
+        "title": "JWT Authentication",
+        "content": "JSON Web Tokens are commonly used to authenticate users in web applications.",
+        "category": "authentication",
+        "source": "security-guide"
+    },
+    {
+        "id": 4,
+        "title": "FastAPI",
+        "content": "FastAPI is a Python framework for building high-performance REST APIs.",
+        "category": "programming",
+        "source": "fastapi-guide"
+    },
+    {
+        "id": 5,
+        "title": "Neural Networks",
+        "content": "Neural networks are computational models used in machine learning and artificial intelligence.",
+        "category": "ai",
+        "source": "ai-guide"
+    },
+    {
+        "id": 6,
+        "title": "Database Indexes",
+        "content": "Database indexes improve query performance by helping the database locate records efficiently.",
+        "category": "database",
+        "source": "sql-performance"
+    },
+    {
+        "id": 7,
+        "title": "ASP.NET Core",
+        "content": "ASP.NET Core is a cross-platform framework for building web applications and REST APIs using C#.",
+        "category": "programming",
+        "source": "dotnet-guide"
+    },
+    {
+        "id": 8,
+        "title": "OAuth 2.0",
+        "content": "OAuth 2.0 is an authorization framework that allows applications to access protected resources.",
+        "category": "authentication",
+        "source": "security-guide"
+    },
+    {
+        "id": 9,
+        "title": "Machine Learning",
+        "content": "Machine learning is a subset of artificial intelligence that enables systems to learn from data.",
+        "category": "ai",
+        "source": "ai-guide"
+    },
+    {
+        "id": 10,
+        "title": "retrieval-augmented generation",
+        "content": "retrieval-augmented generation( RAG ) is an AI architecture that lets large language models (LLMs) pull relevant facts from external sources",
+        "category": "ai",
+        "source": "ai-guide"
+    }
+]

@@ -1,21 +1,21 @@
-# Week 19 — Monitoring and operations
+# Week 19 - Tenant-aware RAG
 
 Source: `docs/RAG_Engineering_Learning_Plan.md` §3 (20-week curriculum).
 Time: 20 hours — theory 4, docs/research 2, exercises 5, project 6, testing/evaluation 2, notes/review 1 (plan §2).
 
 ## Topics
 
-- Observability
-- Reliability
-- Cost and latency optimization
+- Multi-tenancy
+- Tenant isolation
+- Document-level access control
 
 ## Practical outcome
 
-Monitoring and operations.
+Tenant-aware RAG.
 
 ## Project
 
-[`projects/enterprise-rag/`](../projects/enterprise-rag/README.md) — Project 5 - Enterprise Knowledge Platform (Weeks 14-20).
+[`projects/enterprise-rag/`](../projects/enterprise-rag/README.md) — Project 6 - Enterprise Knowledge Platform (Weeks 16-22).
 
 ## Acceptance
 

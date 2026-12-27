@@ -1,7 +1,8 @@
-# Project 5 — Enterprise Knowledge Platform (Weeks 14–20)
+# Project 6 — Enterprise Knowledge Platform (Weeks 16–22)
 
-Plan §6. **Goal:** design and implement an enterprise-ready knowledge platform.
-Weeks: `week-14` · `week-15` · `week-16` · `week-17` · `week-18` · `week-19` · [`week-20`](../../week-20/README.md)
+Plan §6 (renumbered by Module 6, TD-007). **Goal:** design and implement
+an enterprise-ready knowledge platform.
+Weeks: `week-16` · `week-17` · `week-18` · `week-19` · `week-20` · `week-21` · [`week-22`](../../week-22/README.md)
 
 ## Features
 
@@ -21,4 +22,5 @@ security controls, evaluation results, and operational guidance.
 
 ## Status
 
-- [ ] Not started. Builds on Project 4 (production RAG service). Week 20 is the capstone.
+- [ ] Not started. Builds on Project 5 (real-time log intelligence),
+  itself on Project 4 (production RAG service). Week 22 is the capstone.
