@@ -143,3 +143,39 @@ Status: **In progress.** Lesson introduced 2026-12-27; generation step completed
 ### Recommended next lesson
 
 Finish this exact-search timing micro-step (learner implements, instructor reviews prediction-vs-measurement), then proceed to the IVF-style approximate-search prototype as the second practical challenge. Do not advance to vector-database libraries until the NumPy prototype is reviewed.
+
+## 6. Later checkpoint update — IVF milestone (2026-12-28)
+
+> This section supplements, and where stated supersedes, §§1–5 above for the IVF segment. Earlier text is preserved as the historical record of the generation-step checkpoint. Nothing here is marked Mastered.
+
+### 1. Session summary (IVF segment)
+
+- Topics discussed: IVF (inverted file) architecture — centroids, cells/inverted lists, `nprobe`, probing only nearest cells; ANN recall@10 vs exact top-10; recall/latency trade-off and the knee; storing original document indices in cells instead of duplicating embeddings.
+- Important explanations: documents are assigned to their nearest centroid at build time (`similarities = matrix @ centroids.T`, shape `(100000, 50)`; `cell_ids = argmax(..., axis=1)`, shape `(100000,)`); a query ranks centroids, probes the nearest `nprobe` cells, concatenates their index lists into `candidate_indices`, scores only those candidates via `exact_top_k`, then maps candidate-relative indices back with `candidate_indices[relative_indices]`. Miss mechanism: a true neighbour in an unprobed cell, typically near a cell boundary. Scored fraction ≈ `nprobe / 50` for these roughly balanced cells.
+- Examples/code discussed: toy concatenation with `nearest_cells = [7, 12, 4]`, `cells[7] = [5, 10, 15]`, `cells[12] = [2, 8]`, `cells[4] = [1, 9, 20]`; the learner needed a concrete "boxes of index cards tipped into one pile" analogy, after which they produced the correct concatenation. Pseudocode (not yet code) for the first half of `approx_top_k`: centroid scores (predicted shape `(50,)`), rank centroids best-first, take `nprobe`, concatenate cells.
+- Decisions made: continue one small milestone at a time (handoff instructions); no approximate-search library — NumPy prototype reusing the validated `exact_top_k`; known generator centres used instead of learning centroids with k-means (stated simplification); benchmark `nprobe ∈ {1, 3, 5, 10, 50}`, `k = 10`, warmup once, 20 queries timed individually.
+
+### 2. Learning outcomes (IVF segment)
+
+- Demonstrated understanding: the candidate set is the union of document indices in the probed cells — after scaffolding, the learner correctly wrote `[5, 10, 15, 2, 8, 1, 9, 20]`. State: **Attempted** (needed the boxes analogy; initial answer was vague and the learner said "I don't get you", so independent use is not yet shown).
+- Implemented independently: none demonstrated in this segment. `experiments/vector-indexes/ivf_prototype.py` generation + cell construction code was present via a handoff from another session; its authorship/independence was not re-adjudicated here.
+- Struggled with: the abstract meaning of `candidate_indices` (concatenation order/groups) until given a concrete box analogy; validation output was not pasted by the learner.
+- Still needs practice: implementing `approx_top_k` (both halves), the relative→original index mapping, ANN recall@10 computation, finding the knee, and the five IVF knowledge-check questions (boundary miss, `nprobe` effects, ANN vs relevance recall, generous clustered data, `nprobe = 50` degeneration).
+
+### 3. Project status (IVF segment)
+
+- Files: `experiments/vector-indexes/ivf_prototype.py` (64 lines at read time, untracked in git) — prediction comment, config (`N = 100_000`, `D = 384`, `N_CENTROIDS = 50`, `N_QUERIES = 20`), clustered generation (centroids seed 0; documents/queries seed 123, Gaussian noise 0.05 per coordinate, float32, row-normalised), cell construction as lists of original indices, validation prints. No `approx_top_k`, no benchmark table yet.
+- Tests executed: instructor re-ran the script 2026-12-28 with `.venv\Scripts\python.exe experiments/vector-indexes/ivf_prototype.py` — succeeded; output verified centroids `(50, 384)`, documents `(100000, 384)`, queries `(20, 384)`, `float32`, first norms `1.0`, similarities `(100000, 50)`, cell IDs `(100000,)`, **50 cells, first cell 1995 documents, total assigned 100000, largest 2081, smallest 1905** — every document in exactly one cell. The learner's own validation paste is still pending; no pytest exists for this file.
+- Known issues: `cells[0]` print and "First 10 cell IDs" label actually print 100 values (cosmetic); top-level script (no `main()` guard yet — import would execute generation; acceptable at this stage, refactor before adding benchmark/tests that import it); `experiments/vector-indexes/__pycache__/exact_vs_approx.cpython-312.pyc` shows as modified in git (bytecode artifact, not source).
+
+### 4. Reproducibility (IVF segment)
+
+- Command: `.venv\Scripts\python.exe experiments/vector-indexes/ivf_prototype.py` from repo root (Python 3.12.10, NumPy 2.5.5, versions measured earlier today; only NumPy imported plus local `exact_top_k`).
+- No embedding model in this experiment; `D = 384` matches the earlier synthetic shape. Dataset is synthetic clustered data as configured above — ANN recall measured against exact top-10 on the same matrix, not human relevance labels.
+
+### 5. Next steps (IVF segment)
+
+- Learner implements the first half of `approx_top_k(matrix, cells, centroids, query, nprobe, k=10)` — centroid scores with predicted shape `(50,)`, nearest cells, `candidate_indices` concatenation; print shape/length for one query at `nprobe = 3` and stop for review.
+- Then: candidate sub-matrix scoring, relative→original index mapping, and the benchmark loop (`nprobe ∈ {1, 3, 5, 10, 50}`: warmup once, average candidates, ANN recall@10 vs exact, mean ms/query) to identify the knee.
+- Learner pastes their own cell-validation lines; answers the five IVF knowledge-check questions; explains the exact-search timing numbers from the earlier segment (still Attempted there).
+- Carried over unchanged: Week 1 gaps (≥500-document dataset, Day 5 labelled evaluation/FastAPI/C#, Day 1 written exercises) and the Week 2 Day 1 own-words explanation.
